@@ -5,7 +5,7 @@ function Catalogo() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/productos")
+      fetch("https://tp2-tiendasimple-1.onrender.com/api/productos")
       .then((response) => response.json())
       .then((data) => setProducts(data))
       .catch((error) => console.error(error));
