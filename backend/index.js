@@ -65,7 +65,10 @@ app.get("/api/productos/:id", (req, res) => {
   res.json(producto);
 });
 
-// SIEMPRE AL FINAL
-app.listen(3000, () => {
-  console.log("Servidor ejecutándose en puerto 3000");
+// AL FINAL
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Servidor ejecutándose en puerto ${PORT}`);
 });
