@@ -1,0 +1,29 @@
+name: CI Docker Build
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Instalar dependencias del backend
+        run: |
+          cd backend
+          npm install
+
+      - name: Construir imagen Docker
+        run: |
+          cd backend
+          docker build -t tiendasimple-backend .
