@@ -42,6 +42,10 @@ https://github.com/Juanalmona/tp2-tiendasimple
 
 ---
 
+## Tablero Kanban
+
+https://github.com/users/Juanalmona/projects/4/views/1
+
 ## Ejecución local
 
 ### Frontend
