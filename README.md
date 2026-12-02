@@ -10,7 +10,7 @@ Se implementó un backend con Node.js y Express que expone una API REST para obt
 
 ## Frontend
 
-https://TU-SITIO.netlify.app](https://tp2-tiendasimple.netlify.app/)
+https://tp2-tiendasimple.netlify.app/
 
 ---
 
