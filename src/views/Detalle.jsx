@@ -33,7 +33,7 @@ function Detalle() {
   const [product, setProduct] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/api/productos/${id}`)
+    fetch(`https://tp2-tiendasimple-1.onrender.com/api/productos/${id}`)    
       .then((response) => response.json())
       .then((data) => setProduct(data))
       .catch((error) => console.error(error));
