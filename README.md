@@ -1,7 +1,51 @@
+# TP2 Almonacid
+
+## Descripción
+
+Continuación del proyecto TiendaSimple.
+
+Se implementó un backend con Node.js y Express que expone una API REST para obtener los productos. El frontend consume dicha API mediante fetch. El backend fue dockerizado y desplegado en Render. El frontend fue desplegado en Netlify.
+
+---
+
+## Frontend
+
+https://TU-SITIO.netlify.app](https://tp2-tiendasimple.netlify.app/)
+
+---
+
 ## Backend
 
-API desarrollada con Node.js y Express.
+https://tp2-tiendasimple-1.onrender.com/api/productos
 
-## Docker
+---
 
-Backend dockerizado mediante Dockerfile.
+## Repositorio GitHub
+
+https://github.com/Juanalmona/tp2-tiendasimple
+
+---
+
+
+
+## Tecnologías utilizadas
+
+- React
+- Vite
+- Node.js
+- Express
+- Docker
+- Git
+- GitHub Actions
+- Render
+- Netlify
+
+---
+
+## Ejecución local
+
+### Frontend
+
+```bash
+npm install
+npm run dev
