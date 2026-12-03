@@ -53,3 +53,11 @@ https://github.com/users/Juanalmona/projects/4/views/1
 ```bash
 npm install
 npm run dev
+
+
+### Backend
+
+```bash
+cd backend
+npm install
+node index.js
